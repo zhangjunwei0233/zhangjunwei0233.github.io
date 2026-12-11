@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: <strong>CS Undergraduate</strong> at <a href='https://www.ucas.ac.cn/'>UCAS</a> | <strong>Exploring Recursive Self-Improvement for AI</strong>
+subtitle: <strong>CS Undergraduate</strong> at <a href='https://www.ucas.ac.cn/'>UCAS</a> | <strong>Exploring Effective Test-Time Adaptation for AI</strong>
 
 profile:
   align: right
@@ -30,7 +30,7 @@ latest_posts:
 
 Hi! I am a fourth-year undergraduate majoring in Computer Science at <a href='https://www.ucas.ac.cn'>UCAS</a>, where I am fortunate to be advised by <a href='https://ofey.me/'>Prof. Fei Sun</a>.
 
-My research interests lie in AI agents, particularly learning from experience and recursive self-improvement (RSI). My earlier work explored hallucinations and knowledge mechanisms in LLMs.
+My research focuses on AI agents, with the goal of building learning machines that continually adapt to the real world. My earlier work explored hallucinations and knowledge mechanisms in LLMs.
 
 During my second year, I explored chip design through the <a href='https://ysyx.oscc.cc/'>ysyx project</a>. That experience sparked a lasting interest in computing systems and infrastructure, including machine learning systems (MLSys) and high-performance computing (HPC).
 
