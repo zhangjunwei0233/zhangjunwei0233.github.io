@@ -1,0 +1,7 @@
+- title: TensorGarden
+  description: Intuition-first AI notes with hand-crafted diagrams, growing as a connected knowledge garden.
+  img: /assets/img/projects/tensorgarden-card.png
+  full_bleed: true
+  avoid_scaling: true
+  redirect: https://zhangjunwei0233.github.io/TensorGarden/
+  importance: 1
