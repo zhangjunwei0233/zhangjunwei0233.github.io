@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: <strong>CS Undergraduate</strong> at <a href='https://www.ucas.ac.cn/'>UCAS</a> | <strong>Exploring Effective Test-Time Adaptation for AI</strong>
+subtitle: <strong>CS Undergraduate</strong> at <a href='https://www.ucas.ac.cn/'>UCAS</a> | <strong>Exploring Effective Test-Time Continual Learning for AI</strong>
 
 profile:
   align: right

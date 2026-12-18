@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")/../_cv"
+
+latexmk -norc -xelatex -halt-on-error -interaction=nonstopmode -Werror -outdir=build main.tex
+cp build/main.pdf ../assets/pdf/my_cv.pdf

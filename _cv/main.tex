@@ -1,0 +1,114 @@
+% !TEX program = xelatex
+% Adapted from the moderncv template, copyright 2006-2015 Xavier Danaux
+% and 2020-2022 the moderncv maintainers, under the LaTeX Project Public
+% License v1.3c (https://www.latex-project.org/lppl/).
+
+\documentclass[11pt,a4paper,sans]{moderncv}
+\moderncvcolor{blue}
+\moderncvstyle{classic}
+\usepackage[scale=0.75]{geometry}
+\setlength{\footskip}{136.00005pt}
+\usepackage{fontspec}
+\setsansfont{texgyretermes}[
+  Extension=.otf, UprightFont=*-regular, ItalicFont=*-italic,
+  BoldFont=*-bold, BoldItalicFont=*-bolditalic]
+\renewcommand*{\sectionfont}{\Large\mdseries\scshape}
+\usepackage[english]{babel}
+\usepackage{csquotes}
+
+\name{Junwei}{Zhang}
+\title{Computer Science Undergraduate}
+\address{University of Chinese Academy of Sciences}{}{}
+\email{zhangjunwei233@mails.ucas.ac.cn}
+\homepage{zhangjunwei0233.github.io}
+\social[github]{zhangjunwei0233}
+\extrainfo{\href{https://scholar.google.com/citations?user=e-9vd6YAAAAJ}{Google Scholar}}
+
+% Use the same author lists, venue labels and paper links as the website.
+\usepackage[backend=biber,sorting=none,maxnames=99]{biblatex}
+\addbibresource{../_bibliography/papers.bib}
+\DeclareSourcemap{\maps[datatype=bibtex]{
+  \map{\step[fieldsource=abbr,fieldtarget=usera]}
+  \map{\step[fieldsource=paper,fieldtarget=url]}
+}}
+\renewcommand*{\mkbibcompletename}[1]{%
+  \ifboolexpr{test {\ifdefstring{\namepartfamily}{Zhang}} and
+              test {\ifdefstring{\namepartgiven}{Junwei}}}
+    {\textbf{#1}}{#1}}
+\DeclareFieldFormat{cvtitle}{%
+  \href{\thefield{url}}{\resizebox{\minof{\width}{\linewidth}}{\height}{\textbf{#1}}}}
+\DeclareCiteCommand{\publication}{}{%
+  \cvitem[1em]{\small\textbf{\thefield{usera}~\thefield{year}}}{%
+    \raggedright\printfield[cvtitle]{title}\newline
+    {\small\printnames[given-family]{author}}}}{}{}
+
+\begin{document}
+\makecvtitle
+
+\section{Education}
+\cventry{2023.09--Present}{B.S. in Computer
+Science}{University of Chinese Academy of Sciences, School of
+Computer Science and Technology}{Beijing,
+China}{}{
+    \normalsize\textbf{GPA} 3.97/4.00 \qquad \textbf{Class rank} 1/86}
+
+\section{Research Interests}
+\cvitem{}{I study test-time continual learning for AI agents, focusing on how they can
+learn from real-world experience after deployment. My earlier work explored
+hallucinations and factual recall in large language models (LLMs).}
+
+\section{Research Experience}
+
+\cventry{2026.01--2026.10}{Hallucination Mitigation via Abstention}{ICT, CAS}{Beijing\newline\textit{Advisor: Prof. Fei Sun}}{}{
+    \begin{itemize}
+        \item Revisited abstention training and found that its gains came mainly from better answers.
+        \item Developed a simple, more controllable approach that outperformed abstention training.
+    \end{itemize}}
+
+\cventry{2026.04--2026.05}{Improving LLM Knowledge Recall via Reinforcement Learning}{ICT, CAS}{Beijing\newline\textit{Advisor: Prof. Fei Sun}}{}{
+    \begin{itemize}
+        \item Found that RL significantly improves direct knowledge recall in LLMs.
+        \item Provided an empirical explanation for this finding.
+    \end{itemize}}
+
+\cventry{2025.12--2026.01}{Confidence Calibration in Large Language Models}{ICT, CAS}{Beijing\newline\textit{Advisor: Prof. Fei Sun}}{}{
+    \begin{itemize}
+        \item Proposed a generalizable unsupervised method for confidence calibration in LLMs.
+        \item Achieved state-of-the-art performance among unsupervised calibration methods.
+    \end{itemize}}
+
+\section{Research Internship}
+
+\cventry{2026.02--Present}{Research Intern}{Recursive Self-Improvement Team, Meituan Inc.}{Beijing\newline\textit{Mentors: Dr. Jingang Wang \& Dr. Xin Chen}}{}{
+Investigate how to mitigate LLM hallucinations and how agents learn from experience.
+}
+
+\section{Preprints \& Publications}
+
+\publication{zhang2027taps}
+\publication{yang2026reasoningreinforcementlearningunlocks}
+\publication{tan2026basecal}
+
+\section{Projects}
+\cventry{2024.09--2025.09}{One Student One Chip (YSYX)}{}{}{}{
+    \begin{itemize}
+        \item Designed and optimized a RISC-V processor using Chisel HDL.
+        \item Implemented a RISC-V virtual machine for differential testing.
+        \item Developed a lightweight runtime environment to support application-level workloads.
+    \end{itemize}}
+
+\section{Honors \& Awards}
+\cvitem{2024, 2025}{\textbf{National Scholarship (Top 2\%)} \newline
+Ministry of Education of the People’s Republic of China}
+\cvitem{2025}{\textbf{Finalist, Interdisciplinary Contest in Modeling (Top 3\%)} \newline Consortium for Mathematics and its Applications}
+\cvitem{2024, 2025}{\textbf{First-Class Academic Scholarship (Top 5\%)}
+\newline University of Chinese Academy of Sciences}
+\cvitem{2024, 2025, 2026}{\textbf{Triple-A Student} \newline University
+of Chinese Academy of Sciences}
+
+\section{Skills}
+\cvitem{Programming}{Python, PyTorch, C, Verilog, Chisel/Scala}
+\cvitem{Development}{Git, Neovim, Linux}
+\cvitem{Languages}{Chinese (Native), English (Fluent)}
+
+\end{document}

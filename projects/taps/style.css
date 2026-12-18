@@ -1,4 +1,5 @@
 :root { --hero-blue: #A0D3F2; --hero-orange: #F2AD85; --hero-purple: #C4B5E8; }
+.paper-venue { display: block; margin-bottom: 12px; color: var(--primary); font-size: calc(var(--body-size)*.9); font-weight: 700; letter-spacing: .08em; }
 .light-blue { color: var(--hero-blue); }
 .light-orange { color: var(--hero-orange); }
 .light-purple { color: var(--hero-purple); }

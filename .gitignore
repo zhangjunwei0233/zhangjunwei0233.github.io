@@ -1,4 +1,5 @@
 _site
+/_cv/build/
 /projects/*/index.html
 .bundle
 .sass-cache

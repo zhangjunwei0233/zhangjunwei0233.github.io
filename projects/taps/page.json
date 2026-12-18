@@ -1,19 +1,19 @@
 {
-  "title": "TAPS — Strong yet Controllable LLM Abstention",
+  "title": "TAPS — Strong yet Controllable LLM Abstention · ICLR 2027",
   "description": "Against a strong selector, abstention training’s edge comes mostly from answering better, while it fixes coverage. TAPS (train for accuracy, then select post hoc) is a strong baseline that stays controllable.",
   "name": "TAPS",
   "card": {
-    "description": "Strong yet controllable LLM abstention: train for accuracy, then select post hoc.",
+    "description": "ICLR 2027 · Strong yet Controllable LLM Abstention without Learning to Abstain",
     "image": "/assets/img/publications/strong-yet-controllable-llm-abstention.png",
     "order": 1
   },
   "social_title": "Strong yet Controllable LLM Abstention without Learning to Abstain",
   "social_description": "Train for accuracy, then select post hoc: a stronger baseline for learning to abstain.",
   "favicon": "assets/images/favicon.svg",
-  "heading_html": "<span class=\"text-accent\"><strong>Strong</strong></span> yet <span class=\"text-primary\"><strong>Controllable</strong></span> LLM Abstention<br> without Learning to Abstain",
-  "authors_html": "Junwei Zhang<sup>1,2 *</sup>, Yifei Wang<sup>3 *</sup>, Wanli Yang<sup>1,2</sup>, Hexiang Tan<sup>1,2</sup>, Rui Tang<sup>2</sup>,<br class=\"desktop-break\"> Xin Chen, Jingang Wang, Du Su<sup>1</sup>, Fei Sun<sup>1 †</sup>",
+  "heading_html": "<span class=\"paper-venue\">ICLR 2027</span> <span class=\"text-accent\"><strong>Strong</strong></span> yet <span class=\"text-primary\"><strong>Controllable</strong></span> LLM Abstention<br> without Learning to Abstain",
+  "authors_html": "Junwei Zhang<sup>1,2</sup>, Yifei Wang<sup>3</sup>, Wanli Yang<sup>1,2</sup>, Hexiang Tan<sup>1,2</sup>, Rui Tang<sup>2</sup>,<br class=\"desktop-break\"> Xin Chen, Jingang Wang, Du Su<sup>1</sup>, Fei Sun<sup>1 †</sup>",
   "affiliations_html": "<sup>1</sup> State Key Laboratory of AI Safety, Institute of Computing Technology, CAS<br> <sup>2</sup> University of Chinese Academy of Sciences &nbsp; <sup>3</sup> Beijing Institute of Technology",
-  "author_notes_html": "* Equal contribution &nbsp; † Corresponding author",
+  "author_notes_html": "† Corresponding author",
   "navigation": [
     {
       "id": "overview",
@@ -49,14 +49,13 @@
   "resources": [
     {
       "label": "Paper",
-      "href": "https://arxiv.org/abs/2610.16318",
+      "href": "https://openreview.net/forum?id=fyg41v8ETo",
       "icon": "book"
     },
     {
       "label": "Code",
-      "icon": "code",
-      "status": "coming soon",
-      "disabled": true
+      "href": "https://github.com/zhangjunwei0233/TAPS",
+      "icon": "code"
     },
     {
       "label": "Poster",
