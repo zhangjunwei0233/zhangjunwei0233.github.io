@@ -377,6 +377,9 @@ ninja.data = [{
           section: "News",},{id: "news-our-new-preprint-strong-yet-controllable-llm-abstention-without-learning-to-abstain-is-now-available-on-arxiv",
           title: 'Our new preprint Strong yet Controllable LLM Abstention without Learning to Abstain is...',
           description: "",
+          section: "News",},{id: "news-our-paper-strong-yet-controllable-llm-abstention-without-learning-to-abstain-has-been-accepted-to-iclr-2027",
+          title: 'Our paper Strong yet Controllable LLM Abstention without Learning to Abstain has been...',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
